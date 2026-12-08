@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Constellation · Live Bot Map</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="constellation.js"></script>
+</head>
+<body>
+<header>
+  <h1>Live Bot Map</h1>
+  <span class="live"><span id="live-dot" class="dot down"></span><span id="live-text">Loading…</span></span>
+  <div class="stats" id="stats"></div>
+  <input type="search" id="q" placeholder="Search bots, roles, groups" aria-label="Search bots">
+  <span id="hits" class="live"></span>
+  <nav>
+    <a href="index.html">Map</a>
+    <a href="list.html">Cards</a>
+    <a href="constellation.html" class="on">Constellation</a>
+  </nav>
+</header>
+<main>
+  <canvas id="sky" class="sky" aria-label="Constellation view of bot activity"></canvas>
+  <div id="tip" class="tip"></div>
+  <div class="legend"><span><i class="lg-active"></i>Active now (15 min)</span><span><i class="lg-recent"></i>Active today</span><span><i class="lg-idle"></i>This week</span><span><i class="lg-dormant"></i>Quiet</span><span>Node size = messages in last 7 days · times in MST (Arizona)</span></div>
+</main>
+<div class="ticker" aria-label="Activity ticker"><span class="tag">Activity</span><div class="track" id="ticker-track"></div></div>
+</body>
+</html>

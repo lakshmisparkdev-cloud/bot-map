@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Cards · Live Bot Map</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="list.js"></script>
+</head>
+<body>
+<header>
+  <h1>Live Bot Map</h1>
+  <span class="live"><span id="live-dot" class="dot down"></span><span id="live-text">Loading…</span></span>
+  <div class="stats" id="stats"></div>
+  <input type="search" id="q" placeholder="Search bots, roles, groups" aria-label="Search bots">
+  <span id="hits" class="live"></span>
+  <nav>
+    <a href="index.html">Map</a>
+    <a href="list.html" class="on">Cards</a>
+    <a href="constellation.html">Constellation</a>
+  </nav>
+</header>
+<main class="scroll" id="list"><div class="empty">Loading…</div></main>
+<div class="ticker" aria-label="Activity ticker"><span class="tag">Activity</span><div class="track" id="ticker-track"></div></div>
+</body>
+</html>
